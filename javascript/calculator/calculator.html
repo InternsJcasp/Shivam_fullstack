@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+  </head>
+  
+  <body>
+    <div class="container">
+      <h2>Calculator</h2>
+      <form class="form">
+        <div class="inputs">
+          <label for="input1">input1:</label>
+          <input
+           
+            type="text"
+            placeholder="Enter Input 1"
+            id="input1"
+            required
+          />
+        </div>
+        <div class="inputs">
+          <label for="input2">Input2:</label>
+          <input
+    
+            type="text"
+            placeholder="Enter Input 2"
+            id="input2"
+            required
+          />
+        </div>
+<div class="btn">
+
+    <button type="submit" id="add-btn">add</button>
+    <button type="submit" id="sub-btn">subtract</button>
+    <button type="submit" id="divide-btn">divide</button>
+    <button type="submit" id="multiply-btn">multiply</button>
+</div>
+        <span id="result"></span>
+      </form>
+    </div>
+    <script src="calculator.js"></script>
+  </body>
+</html>

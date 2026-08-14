@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temprature Converter</title>
+    <link rel="stylesheet" href="temprature.css">
+  </head>
+  
+  <body>
+    <div class="container">
+      <h2>Temprature Converter</h2>
+      <form class="form">
+        <div class="inputs">
+          <label for="temp">Temprature:</label>
+          <input
+            type="number"
+            step="0.001"
+            placeholder="enter Temprature"
+            id="temp"
+            required
+          />
+        </div>
+       
+
+        <button type="submit" id="calculate-btn">Convert</button>
+        <span id="result"></span>
+      </form>
+    </div>
+    <script src="temprature.js"></script>
+  </body>
+</html>
