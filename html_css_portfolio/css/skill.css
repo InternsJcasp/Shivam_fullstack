@@ -1,0 +1,50 @@
+.skill-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+@media only screen and (max-width: 600px) {
+    .skill-container {
+        flex-direction: column;
+        padding: 1rem;
+    }
+}
+.card {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    text-align: center;
+    padding: 3rem;
+    border-radius: 0.5rem;
+    border: 12px gray;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+     flex: 0 0 calc((100% - 40px) / 3);
+
+}
+
+.skill-img{
+    height: 5rem;
+    width: 5rem;
+    border-radius: 100%;
+}
+.skill-name{
+    font-size: 1.5rem;
+    font: bolder;
+}
+.skill-description{
+    font-size: 1rem;
+    font: bold;
+}
+h1 {
+    padding: 1rem;
+    text-align: center;
+    font-size: 2rem;
+    color: rgb(240, 147, 25);
+    
+}

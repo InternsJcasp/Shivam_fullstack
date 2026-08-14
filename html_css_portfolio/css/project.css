@@ -1,0 +1,61 @@
+body{
+    background: #ffffff;
+    font-family: cursive;
+    
+}
+.card{
+    text-align: center;
+   padding:3rem;
+   border-radius: 0.5rem;
+   border: 1px  gray;
+   box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+   flex: 0 0 calc((100% - 40px) / 3);
+   cursor: pointer;
+
+}
+
+.project-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:1rem;
+    padding:2rem;
+}
+@media only screen and (max-width: 600px){
+    .project-container{
+        flex-direction: column;
+    }
+}
+
+#title{
+    font-family: cursive;
+    font-size: 2rem;
+    color: rgb(226, 165, 33);
+     padding:0.5rem;
+}
+#description{
+    color: rgb(180, 140, 54);
+    font-size: 1rem;
+     padding:0.5rem;
+}
+.demo{
+    width: 100%;
+    position: relative;
+    color: aquamarine;
+    z-index: 2;
+    background-color: rgb(89, 170, 245);
+    border-radius: 10px;
+    padding: 0.5rem;
+    outline: none;
+    text-align: center;
+    font-size: 1rem;
+    border: none;                                                                                                                                                                               
+}
+h1 {
+    padding: 1rem;
+    text-align: center;
+    font-size: 2rem;
+    color: rgb(240, 147, 25);
+    
+}

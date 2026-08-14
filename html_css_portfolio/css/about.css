@@ -1,0 +1,29 @@
+.about-bg{
+    background: #ffffff;
+}
+.greeting{
+    font-size: 1rem;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    color: rgb(219, 212, 212);
+}
+#about-img{
+      position: relative;
+    z-index: 10;
+    height: 15rem;
+    width: 15rem;
+    /* border-radius: 1rem; */
+}
+button a{
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+h1 {
+    padding: 1rem;
+    text-align: center;
+    font-size: 2rem;
+    color: rgb(240, 147, 25);
+    
+}
